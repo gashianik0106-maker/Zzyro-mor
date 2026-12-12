@@ -1,4 +1,4 @@
-/* Kingmor release cards + admin publisher. Messages are always plain text. */
+/* ZYRO MOR release cards + admin publisher. Messages are always plain text. */
 (function () {
   'use strict';
   var mount = document.currentScript || document.querySelector('script[data-kingmor-changelog]');

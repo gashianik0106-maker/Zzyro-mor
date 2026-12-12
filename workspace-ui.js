@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var script = document.querySelector('[data-workspace-ui]'), viewer = script ? script.dataset.viewer : 'guest';
-  var storageKey = 'kingmor-ui-v2:' + viewer, language = 'en', theme = 'blue', darkMode = false;
+  var storageKey = 'kingmor-ui-v2:' + viewer, language = 'en', theme = 'red', darkMode = false;
   var colors = {
     blue: ['#1769e8', '#edf4ff', '#83b9ff', '#142d4c'], violet: ['#6d42df', '#f1ecff', '#b49aff', '#322356'],
     green: ['#08775a', '#e5f6ee', '#61d5ae', '#11372e'], rose: ['#b43567', '#ffedf3', '#ff8bb7', '#3c1d30'],
